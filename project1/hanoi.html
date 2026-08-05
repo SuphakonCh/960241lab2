@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="hanoi.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tower of Hanoi</h1>
+
+        <div class="controls" style="text-align: center; margin-bottom: 20px;">
+            <button id="startBtn" style="padding: 10px 20px; font-size: 16px; margin-right: 10px; cursor: pointer;">Start</button>
+            <button id="resetBtn" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">Reset</button>
+        </div>
+
+        <div class="tower" id="tower-a">
+            <div class="disk" id="disk1"></div>
+            <div class="disk" id="disk2"></div>
+            <div class="disk" id="disk3"></div>
+            <div class="tower-label">A</div>
+        </div>
+        
+        <div class="tower" id="tower-b">
+            <div class="tower-label">B</div>
+        </div> 
+    
+        <div class="tower" id="tower-c">
+            <div class="tower-label">C</div>
+        </div> 
+    </div>
+</body>
+</html>
